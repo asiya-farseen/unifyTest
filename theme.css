@@ -1,0 +1,26 @@
+:root {
+  --primary-color: #0ea5e9;
+  --secondary-color: #6c757d;
+  --success-color: #22c55e;
+  --error-color: #ef4444;
+  --font-family: 'Inter', sans-serif;
+  --border-radius: 8px;
+}
+
+body {
+  font-family: var(--font-family);
+  background: #f9fafb;
+  margin: 0;
+}
+
+.btn {
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--primary-color);
+  color: white;
+}
